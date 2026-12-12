@@ -22,14 +22,14 @@ A los dos o tres minutos la pagina esta en:
 
 La segunda es la que hay que pegar en Play Console.
 
-## Antes de publicarla
+## El correo de contacto
 
-Las dos paginas tienen escrito `[ESCRIBE AQUI TU CORREO]`. Hay que cambiarlo
-por un correo de verdad.
+Las dos paginas ponen **catgamesupport@gmail.com**, que es el del juego y no el
+personal de nadie. Cualquiera puede leerlo, igual que en la ficha de cualquier
+aplicacion de Play, y para eso esta.
 
-**Ojo: ese correo lo va a poder leer cualquiera**, igual que lo lee cualquiera
-en la ficha de cualquier aplicacion de Play. Si no quieres dar el de siempre,
-crea uno aparte para el juego.
+Si algun dia cambia hay que tocarlo en TRES sitios: `index.html`,
+`privacidad.html` y el `PRIVACIDAD.md` del proyecto de Unity, que dice lo mismo.
 
 ## Para cambiar algo
 
